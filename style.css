@@ -6,16 +6,16 @@ body{
     font-size: 20px;
     font-family: 'Indie';
     margin: 0;
-    background-color: rgb(240, 192, 226);
+    background-color: rgb(245, 235, 242);
 }
 header{
-    background-color: #df55b3;
-    color: white;
+    background-color: #f39fd8;
+    color: rgb(242, 34, 169);
     padding: 20px;
     text-align:center;
 }
 nav{
-    background-color: #eb99cb;
+    background-color: #f3c4e1;
     padding: 10px;
     text-align: center;
 }
@@ -38,19 +38,20 @@ nav ul li a{
 main{
     padding: 20px;
     text-align: center;
+    color:rgb(242, 34, 169)
 }
 main img{
-   width: 50%;
+   width: 10%;
     max-width: 300px;
     margin-top: 20px;
     border-radius: 10px;
     position: relative;
-    bottom: 20px;
-    left: 00px;
+    bottom: 620px;
+    left: -100px;
     max-width: 550px;
 }
 footer{
-    background-color: rgb(232, 104, 176);
+    background-color: rgb(244, 174, 214);
     color: white;
     text-align: center;
     padding: 15px;
@@ -59,3 +60,12 @@ footer{
     width: 100%;
 }
 
+
+#castiel{
+    width: 1000px;
+    margin-top: 20px;
+    border-radius: 10px;
+    position: relative;
+    bottom: 40px;
+    left: -150px;
+}
